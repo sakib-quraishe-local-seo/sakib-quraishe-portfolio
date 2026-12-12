@@ -202,7 +202,15 @@ p { overflow-wrap: break-word; }
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .metric-label { color: var(--muted); font-size: .86rem; font-weight: 600; }
+.case-card { display: flex; flex-direction: column; }
 .case-card > p:last-child { margin-top: .8rem; }
+.case-card > p.case-btn-row { margin-top: auto; padding-top: 1.25rem; }
+.btn-case {
+  padding: .68rem 1.2rem; font-size: .94rem; font-weight: 800; color: #07111F;
+  background: linear-gradient(120deg, var(--accent), var(--accent2));
+  box-shadow: 0 10px 26px rgba(var(--accent-rgb), .32);
+}
+.btn-case:hover { color: #07111F; text-decoration: none; box-shadow: 0 16px 36px rgba(var(--accent2-rgb), .42); }
 .fine-print { color: var(--muted); font-size: .92rem; margin-top: 2rem; text-align: center; }
 
 /* FAQ accordion */
