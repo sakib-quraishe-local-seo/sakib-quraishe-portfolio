@@ -72,14 +72,15 @@ nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width
 /* hero */
 .hero{min-height:100svh;display:flex;align-items:center;padding-top:130px;overflow:hidden;background:radial-gradient(900px 520px at 85% 10%,rgba(109,92,255,.35),transparent 65%),radial-gradient(700px 500px at 0% 100%,rgba(79,209,255,.06),transparent 70%)}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(46px,6.4vw,94px)}
-.hero h1 .line{white-space:nowrap}
-.hero h1 .line:nth-child(2){font-size:.86em;margin:.06em 0}
-.hero h1 .line:nth-child(3){font-size:.6em}
-.hero h1 .line{display:block;overflow:hidden}
-.hero h1 .line span{display:inline-block;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
-.hero h1 .line:nth-child(2) span{animation-delay:.12s}
-.hero h1 .line:nth-child(3) span{animation-delay:.24s}
+.hero .hero-headline{font-size:clamp(46px,6.4vw,94px);margin:0}
+.site-h1{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;font-size:clamp(22px,3vw,34px);line-height:1.15;margin:14px 0 6px}
+.hero .hero-headline .line{white-space:nowrap}
+.hero .hero-headline .line:nth-child(2){font-size:.86em;margin:.06em 0}
+.hero .hero-headline .line:nth-child(3){font-size:.6em}
+.hero .hero-headline .line{display:block;overflow:hidden}
+.hero .hero-headline .line span{display:inline-block;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero .hero-headline .line:nth-child(2) span{animation-delay:.12s}
+.hero .hero-headline .line:nth-child(3) span{animation-delay:.24s}
 .outline{color:transparent;-webkit-text-stroke:1.5px var(--sage2)}
 @keyframes up{to{transform:none}}
 .rot{display:inline-block;color:var(--mint);min-width:1ch}
@@ -234,7 +235,7 @@ footer a:hover{color:#fff}
 .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 .rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .line span{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero .hero-headline .line span{transform:none}}
 
 /* render additions: titles, slogan, maps, footer */
 .role-line{margin-top:22px;font-weight:800;font-size:clamp(16px,1.8vw,20px);color:var(--ivory);letter-spacing:-.2px}
@@ -266,7 +267,8 @@ footer .wrap{flex-direction:column;gap:20px}
   <div class="wrap hero-grid">
     <div>
       <div class="mono eyebrow">Local SEO · AEO · GEO · Chittagong, Bangladesh</div>
-      <h1><span class="line"><span>Sakib Quraishe</span></span><span class="line"><span><span class="rot" id="rot">Local SEO</span></span></span><span class="line"><span class="outline">Expert in Bangladesh</span></span></h1>
+      <h1 class="site-h1">Sakib Quraishe | Local SEO Expert in Bangladesh</h1>
+      <h2 class="hero-headline disp"><span class="line"><span>Sakib Quraishe</span></span><span class="line"><span><span class="rot" id="rot">Local SEO</span></span></span><span class="line"><span class="outline">Expert in Bangladesh</span></span></h2>
       <p class="role-line">Head of SEO at EasyGrow Digital &amp; Co-Founder of Local Rank Forge</p>
       <p class="lead">Sakib Quraishe helps service businesses in North America, the UK, Australia and Asia show up in the Google Maps top 3, organic search and AI answers, and turn that visibility into calls, directions and booked jobs.</p>
       <div class="hero-ctas">
