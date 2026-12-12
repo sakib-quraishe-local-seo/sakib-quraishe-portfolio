@@ -58,6 +58,7 @@
     var target = parseInt(el.getAttribute('data-count'), 10);
     if (isNaN(target)) return;
     if (reduced) { el.textContent = target; return; }
+    el.textContent = '0';
     var duration = 1500, start = null;
     function step(ts) {
       if (!start) start = ts;
@@ -78,7 +79,13 @@
         }
       });
     }, { threshold: 0.4 });
-    counters.forEach(function (el) { cio.observe(el); });
+    counters.forEach(function (el) {
+      // HTML carries the final value for no-JS/crawlers; JS resets to 0
+      // so the count-up animates from zero when scrolled into view.
+      // Reduced-motion keeps the final value untouched.
+      if (!reduced) el.textContent = '0';
+      cio.observe(el);
+    });
   } else {
     counters.forEach(countUp);
   }
